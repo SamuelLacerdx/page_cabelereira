@@ -76,7 +76,7 @@ h1 {
 .servico {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  grid-template-rows: 300px 1fr 1fr;
+  grid-template-rows: 300px 1fr 1fr 1fr;
   width: 100%;
   height: 100dvh;
 }
@@ -93,8 +93,7 @@ h1 {
 }
 
 .container-servico {
-  padding-left: 20px;
-  padding-right: 20px;
+padding: 0px 40px;
   grid-column: 1/-1;
   grid-row: 2/-1;
   display: grid;
@@ -106,10 +105,14 @@ h1 {
   flex-direction: column;
   align-items: center;
   text-align: center;
+  text-decoration: none; 
+  color: inherit;
+  cursor: pointer;
 }
 
 .card-servico > img {
   width: 250px;
+  height: 350px;
   border: 1px solid #b99649;
   border-radius: 40px;
 }
@@ -120,6 +123,12 @@ h1 {
 
   color: #c0751d;
   font-size: 25px;
+}
+
+.descricao-servico {
+  font-size: 15px;
+  max-width: 30ch; 
+  word-wrap: break-word;
 }
 
 .card-servico > p {
