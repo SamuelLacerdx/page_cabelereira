@@ -17,6 +17,7 @@ header {
   width: 100dvw;
   position: fixed;
   z-index: 1;
+  border-bottom: 1px solid #b99649 ;
 }
 
 nav {
@@ -55,3 +56,4 @@ h1 {
   text-align: center;
   justify-self: center;
 }
+
