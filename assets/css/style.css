@@ -85,7 +85,6 @@ h1 {
 .titulo {
   grid-column: 2/4;
   justify-self: center;
-  padding-top: 100px;
 }
 
 .titulo > p {
