@@ -80,6 +80,7 @@ h1 {
   grid-template-rows: 300px 1fr 1fr 1fr 1fr auto;
   width: 100%;
   min-height: 100dvh;
+  padding-bottom: 50px;
 }
 
 .titulo {
@@ -88,7 +89,7 @@ h1 {
 }
 
 .titulo > p {
-  padding-top: 70px;
+  padding-top: 80px;
   font-size: 50px;
   border-bottom: 2px solid black;
 }
@@ -193,4 +194,8 @@ h1 {
   max-width: 30ch;
   word-wrap: break-word;
   letter-spacing: 2px;
+}
+
+.proficionais{
+  background-color: #93642B;
 }
