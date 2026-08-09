@@ -277,3 +277,71 @@ iframe{
 .endereco-escrito > img{
   width: 20px;
 }
+footer{
+  background-color: #86551d;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  height: 100px;
+  padding: 10px 50px;
+}
+
+h5{
+  font-family: var(--fonte1);
+  font-size: 20px;
+  color: white;
+}
+
+.navegacao,
+.contato-footer{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.navegacao > p,
+.contato-footer > p{
+  font-size: 20px;
+  color: #D0AB59;
+  font-weight: bold;
+  margin: 0;
+}
+
+.navegacao > a,
+.contato-footer > a{
+  font-size: 15px;
+  color: white;
+  text-decoration: none;
+}
+
+.navegacao > a:hover,
+.contato-footer > a:hover{
+  color: #D0AB59;
+}
+
+.contato-footer{
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.contato-footer > p{
+  font-size: 18px;
+  color: #D0AB59;
+  font-weight: bold;
+  margin: 0;
+}
+
+.contato-footer > a{
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+}
+
+.contato-footer > a > p{
+  font-size: 13px;
+  color: white;
+  margin: 0;
+}
